@@ -1,0 +1,1341 @@
+{
+ "updated": "2027-01-01",
+ "repos": {
+  "fossasia/badgemagic-app": {
+   "stars": 2062,
+   "pushed": "2027-01-01",
+   "description": "Badge Magic with LEDs - mobile and desktop app, iOS, Mac, Android",
+   "language": "Dart",
+   "homepage": "",
+   "archived": false
+  },
+  "fossasia/badgemagic-firmware": {
+   "stars": 1632,
+   "pushed": "2026-12-31",
+   "description": "Hardware details and information to build an open firmware for LED badge",
+   "language": "C",
+   "homepage": "https://badgemagic.fossasia.org",
+   "archived": false
+  },
+  "fossasia/badgemagic-hardware": {
+   "stars": 1553,
+   "pushed": "2026-07-06",
+   "description": "Badge Magic Hardware Board",
+   "language": "",
+   "homepage": "https://badgemagic.fossasia.org",
+   "archived": false
+  },
+  "fossasia/badgemagic.fossasia.org": {
+   "stars": 1524,
+   "pushed": "2026-12-27",
+   "description": "Badge Magic Documentation https://badgemagic.fossasia.org",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "fossasia/led-name-badge-ls32": {
+   "stars": 781,
+   "pushed": "2026-12-29",
+   "description": "Upload tool for an led name tag with USB-HID interface",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "fossasia/badgemagic-art": {
+   "stars": 669,
+   "pushed": "2026-12-28",
+   "description": "A collection of pixel art designs for LED name badges (11x44 pixel displays)",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "fossasia/badgemagic-rs": {
+   "stars": 102,
+   "pushed": "2026-12-28",
+   "description": "Badge Magic in Rust",
+   "language": "Rust",
+   "homepage": "https://badgemagic.fossasia.org",
+   "archived": false
+  },
+  "fossasia/badgemagic-go": {
+   "stars": 21,
+   "pushed": "2025-04-07",
+   "description": "Badge Magic in Go",
+   "language": "Go",
+   "homepage": "",
+   "archived": false
+  },
+  "fossasia/badgemagic-case": {
+   "stars": 32,
+   "pushed": "2025-02-13",
+   "description": "",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "flathub/org.fossasia.BadgeMagic": {
+   "stars": 0,
+   "pushed": "2026-11-18",
+   "description": "",
+   "language": "",
+   "homepage": "https://flathub.org/apps/details/org.fossasia.BadgeMagic",
+   "archived": false
+  },
+  "LeonKohli/ledbadge": {
+   "stars": 4,
+   "pushed": "2027-01-01",
+   "description": "Open firmware and browser app for the 44×11 LED name badge (CH582M)",
+   "language": "Rust",
+   "homepage": "https://ledbadge.vercel.app",
+   "archived": false
+  },
+  "unk1nd/badgemagic": {
+   "stars": 3,
+   "pushed": "2026-12-30",
+   "description": "Demo-scene firmware for the 11×44 LED name badge (Badge Magic, CH582M). Draws 3D logos, lightning, a waving flag and a cat with laser eyes live on the badge: 76 pictures a second, 64 brightness levels. Works with macOS and Linux.",
+   "language": "C",
+   "homepage": "https://bendiksens.net",
+   "archived": false
+  },
+  "xecaz/badge.magic.xecaz": {
+   "stars": 8,
+   "pushed": "2026-12-30",
+   "description": "76 FPS Baby!",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "Nixntric/nicks-badge-firmware": {
+   "stars": 1,
+   "pushed": "2026-10-24",
+   "description": "Custom firmware for the B1144C LED name badge (CH582M, 44x11): flash mode without opening it, brightness menu, tall images, border styles. Built on FOSSASIA's badgemagic-firmware.",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "fabi160704/badgemagic-firmware": {
+   "stars": 1,
+   "pushed": "2026-12-27",
+   "description": "Badge Magic firmware for LED name badges with the board B1144C_260404 (USB-C, two keys): both keys work, all 44 columns light up, new messages over Bluetooth without a key press",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "calnix-dev/Calnixs-led-badge-firmware": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "Firmware for 44×11 LED name badges with a WCH CH582M chip to extend functionality.",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "kanni/led-badge-firmware": {
+   "stars": 0,
+   "pushed": "2026-12-31",
+   "description": "",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "biemster/ch32fun_ch582_ledbadge": {
+   "stars": 7,
+   "pushed": "2026-01-08",
+   "description": "CH582 11x44 LED badge firmware with ch32fun",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "hamish-milne/ch32fun_ch582_ledbadge": {
+   "stars": 3,
+   "pushed": "2026-02-09",
+   "description": "CH582 11x44 LED badge firmware with ch32fun",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "ngorgi/badgehax": {
+   "stars": 1,
+   "pushed": "2027-01-01",
+   "description": "Firmware for the 11x44 name badges with lots of cool features",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "taxfromdk/badgefun": {
+   "stars": 0,
+   "pushed": "2026-12-31",
+   "description": "",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "marcoag/BadgeKino": {
+   "stars": 0,
+   "pushed": "2026-12-29",
+   "description": "Movie firmware for the 44x11 LED badge: plays minutes of animation from flash",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "marcoag/MagicDoom": {
+   "stars": 1,
+   "pushed": "2026-12-29",
+   "description": "MagicDoom: an original first-person maze shooter for the 44x11 Badge Magic LED badge (CH582), as a game-only firmware image",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "marcoag/MagicKey": {
+   "stars": 0,
+   "pushed": "2026-12-29",
+   "description": "Security key firmware for CH582 LED badges",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "pierce403/frogalert": {
+   "stars": 3,
+   "pushed": "2026-10-31",
+   "description": "Rust firmware experiment for BLE-aware BadgeMagic nametags",
+   "language": "JavaScript",
+   "homepage": "",
+   "archived": false
+  },
+  "PatrickDaG/badge": {
+   "stars": 1,
+   "pushed": "2025-12-31",
+   "description": "",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "ViddeM/badgemagic-rs-firmware": {
+   "stars": 0,
+   "pushed": "2026-12-31",
+   "description": "Firmware for badgemagic ",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "MaticBabnik/badgemagic-fancy": {
+   "stars": 0,
+   "pushed": "2026-02-02",
+   "description": "My terrible hack of the fossasia/badgemagic-firmware. Implements a fancy \"scrolling glow\" animation.  ",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "roobert/badgemagic-firmware": {
+   "stars": 0,
+   "pushed": "2027-01-01",
+   "description": "Hardware details and information to build an open firmware for LED badge",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "kienvo/badgemagic-firmware": {
+   "stars": 1,
+   "pushed": "2026-07-21",
+   "description": "GSoC 2024 @fossasia: Open firmware for LED badges",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "ctrlVnt/badgemagic-firmware": {
+   "stars": 0,
+   "pushed": "2026-11-17",
+   "description": "ctrlVnt version of BadgeMagic firmware",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "hibbes/led-badge": {
+   "stars": 0,
+   "pushed": "2026-12-24",
+   "description": "11x44 LED-Namensbadge: Werkzeuge, Badge Studio und angepasste Open-Source-Firmware (CH582M)",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "Timon-sys/badgemagic-toolkit": {
+   "stars": 1,
+   "pushed": "2026-12-26",
+   "description": "One Python tool + patched firmware for the CH582 / LS32 LED name badges (Badge Magic): USB + BLE config, text/images, streaming, battery, flashing.",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "thangman22/badge-magic-web": {
+   "stars": 2,
+   "pushed": "2026-03-17",
+   "description": "Design and send to FOSSASIA LED name badges from the browser. Animated text, pixel-art icons, Web Bluetooth.",
+   "language": "JavaScript",
+   "homepage": "https://thangman22.github.io/badge-magic-web/",
+   "archived": false
+  },
+  "FearTheDude/led-badge-web": {
+   "stars": 0,
+   "pushed": "2026-12-07",
+   "description": "Browser app for CH58x LED name badges (Badge Magic/LSLED, idealLED): send text, emojis and pixel art via Bluetooth LE or USB (WebHID) – no install. 8 memory slots, live animated preview, 20 pixel fonts, all effects, German/English UI. Plain HTML/CSS/JS, runs in Chrome/Edge.",
+   "language": "JavaScript",
+   "homepage": "https://fearthedude.github.io/led-badge-web/",
+   "archived": false
+  },
+  "martinbogo/BlinkenBadge": {
+   "stars": 3,
+   "pushed": "2026-12-29",
+   "description": "Animation studio for the nyx v1 LED badge (WCH CH582, 44x11 monochrome). USB and BLE, stock firmware.",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "AndrewMohawk/nyxbadge-webapp": {
+   "stars": 0,
+   "pushed": "2026-12-17",
+   "description": "Browser-based WebHID controller for compatible CH583 44x11 LED badges",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  },
+  "renehamburg/40c3-led-badge": {
+   "stars": 0,
+   "pushed": "2026-12-29",
+   "description": "Browser-UI, Designs und Pixel-Editor fuer das #FossAsia 44x11-LED-Badge (welches u.A. beim #40C3 zu erwerben gibt/gab)",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "5inf/lsled_controller": {
+   "stars": 2,
+   "pushed": "2026-09-19",
+   "description": "A web based tool to configure 44 x 11 pixel BLE name tags from LeSun",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "wiegandquartier/badgestudio": {
+   "stars": 0,
+   "pushed": "2026-11-27",
+   "description": "LED 44x11 Badge Design Studio",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "fencewatcher/badge-studio": {
+   "stars": 0,
+   "pushed": "2026-12-31",
+   "description": "Offline editor, animation preview and USB/Bluetooth uploader for 44 × 11 Badge Magic displays running stock firmware. Web, Android and macOS.",
+   "language": "JavaScript",
+   "homepage": "https://fencewatcher.github.io/badge-studio/",
+   "archived": false
+  },
+  "silkine/LEDBadges": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "Badge Studio – Create and transfer LED badge animations in the browser.",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "P7uis/LEDBadgeStudio": {
+   "stars": 0,
+   "pushed": "2026-11-24",
+   "description": "Local-first LED name badge editor PWA with WebHID, pixel editing, icons and local fonts.",
+   "language": "JavaScript",
+   "homepage": "https://p7uis.github.io/LEDBadgeStudio/",
+   "archived": false
+  },
+  "mitsuharu/led-name-badge": {
+   "stars": 0,
+   "pushed": "2027-01-01",
+   "description": "Shigezone で販売している LEDネームバッジの書き換え Web アプリ",
+   "language": "JavaScript",
+   "homepage": "https://mitsuharu.github.io/led-name-badge/",
+   "archived": false
+  },
+  "stub1t/badgeled": {
+   "stars": 0,
+   "pushed": "2025-11-10",
+   "description": "LED badge frame editor for 44x11 LS32-style devices. In-browser grid editor, ASCII import, multi-frame animation, .led export compatible with direct pixel programming scripts.",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "TKems/LED-Name-Badge-Web-Bluetooth": {
+   "stars": 0,
+   "pushed": "2026-06-19",
+   "description": "A web bluetooth implemention of a python controller for LED name badges.",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "ok1cdj/led-name-badge-web-ls32": {
+   "stars": 1,
+   "pushed": "2026-07-17",
+   "description": "",
+   "language": "TypeScript",
+   "homepage": "https://led-name-badge-web-ls32-39bn.vercel.app",
+   "archived": false
+  },
+  "rlongdragon/Badge-Magic-Config-Generator": {
+   "stars": 5,
+   "pushed": "2026-10-09",
+   "description": "好用的編輯器",
+   "language": "JavaScript",
+   "homepage": "https://rlongdragon.github.io/Badge-Magic-Config-Generator/",
+   "archived": false
+  },
+  "runjak/lsled-web": {
+   "stars": 0,
+   "pushed": "2020-12-14",
+   "description": "",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": true
+  },
+  "Shoggomo/led-badge-tool": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "Check, flash and fill a B1144C LED badge from your phone",
+   "language": "Python",
+   "homepage": "https://shoggomo.github.io/led-badge-tool/",
+   "archived": false
+  },
+  "Bernhard2000/BadgeMagic-DotWave": {
+   "stars": 3,
+   "pushed": "2026-12-30",
+   "description": "BadgeMagic Linux and Android App with custom firmware",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  },
+  "dlehmann/ledbadge": {
+   "stars": 1,
+   "pushed": "2026-12-07",
+   "description": "Program USB LED name badges (11x44, 0416:5020) on Linux, macOS and Windows: GUI editor with live preview, fonts, frames and effects, plus a CLI",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "DVSProductions/BadgeStudio": {
+   "stars": 0,
+   "pushed": "2026-07-01",
+   "description": "A native design studio for cheap 44x11 LED name badges - text, icons, images, live preview, native USB upload, auto-updating.",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "Nixntric/nicks-badge-app": {
+   "stars": 0,
+   "pushed": "2026-10-24",
+   "description": "Desktop app and CLI for the 44x11 LED name badge: LED-accurate preview, GIFs, per-badge profiles, built-in firmware updater.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "uintdev/led-badge-studio": {
+   "stars": 0,
+   "pushed": "2026-12-10",
+   "description": "Cross-platform message designer and uploader for USB LED badges (0416:5020)",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "lkoehl/Namensschild": {
+   "stars": 0,
+   "pushed": "2026-09-07",
+   "description": "macOS-App für elektronisch programmierbare LED-Namensschilder (ALLNET 167016–167024, Lesun LS32, USB-HID 0416:5020) — Ersatz für die reine Windows-Software",
+   "language": "Swift",
+   "homepage": "",
+   "archived": false
+  },
+  "Nill-os/Nill-Magic-Badge": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "LED Badge Designer - Flutter app for programming LED name badges over BLE",
+   "language": "Dart",
+   "homepage": "",
+   "archived": false
+  },
+  "abranson/badge-magic": {
+   "stars": 0,
+   "pushed": "2026-09-29",
+   "description": "Port of the BadgeMagic app to SailfishOS",
+   "language": "C++",
+   "homepage": "",
+   "archived": false
+  },
+  "Blockmaster2706/badgewizardry": {
+   "stars": 0,
+   "pushed": "2026-01-01",
+   "description": "Basically the badgemagic App, but written in Tauri, with some QoL Stuff added",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  },
+  "nghorbani/led-badge": {
+   "stars": 0,
+   "pushed": "2026-11-29",
+   "description": "Editor and USB uploader for 11x44 LED name badges (USB 0416:5020): Android app and Python tools",
+   "language": "Kotlin",
+   "homepage": "",
+   "archived": false
+  },
+  "movatica/LEDTagProgrammer": {
+   "stars": 0,
+   "pushed": "2023-10-05",
+   "description": "Android app to programm 44x11 and 48x12 pixel LED tags using USB OTG.",
+   "language": "Kotlin",
+   "homepage": "",
+   "archived": false
+  },
+  "uisgebeatha/badgey": {
+   "stars": 0,
+   "pushed": "2026-10-02",
+   "description": "Windows utility for programming LSLED / CH583 44x11 LED name badges",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "LaskaKit/OpenLEDBadge": {
+   "stars": 4,
+   "pushed": "2026-12-03",
+   "description": "An open source QT reimplementation of software used for a series of Chineese LED badges. ",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ProjectHazelita/LedScribe": {
+   "stars": 0,
+   "pushed": "2026-10-18",
+   "description": "[🛠️|🧰] Writing utility for CH546 11×44 displays",
+   "language": "C++",
+   "homepage": "",
+   "archived": false
+  },
+  "TheFDI/led-display-lan-2026": {
+   "stars": 0,
+   "pushed": "2026-10-18",
+   "description": "Windows Tray app to control and upload animations to a LED thingie",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Dankward15738/LED-badge-gui": {
+   "stars": 0,
+   "pushed": "2024-11-11",
+   "description": "TKInter GUI für lednamebadge.py",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Nilhcem/ble-led-name-badge-android": {
+   "stars": 54,
+   "pushed": "2018-01-14",
+   "description": "An Android app to control an LED Name Badge",
+   "language": "Kotlin",
+   "homepage": "",
+   "archived": false
+  },
+  "jnweiger/led-name-badge-ls32": {
+   "stars": 314,
+   "pushed": "2024-08-08",
+   "description": "Upload tool for an led name tag with USB-HID interface",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "HappyCodingRobot/USB_LED_Badge": {
+   "stars": 17,
+   "pushed": "2019-11-22",
+   "description": "USB LED Badge commandline tool",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "birkenfeld/led-name-tag-programmer": {
+   "stars": 11,
+   "pushed": "2026-02-21",
+   "description": "Programmer for Chinese 11x44 LED name tags",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "cat-in-136/led-name-badge": {
+   "stars": 8,
+   "pushed": "2026-02-23",
+   "description": "USB LED name badge control tool",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "aeble/lsled-badge": {
+   "stars": 1,
+   "pushed": "2026-12-03",
+   "description": "Send text to LSLED (and fee9) LED name badges over Bluetooth LE, with terminal and browser preview. 17 languages.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "M4GNV5/BluetoothLEDBadge": {
+   "stars": 5,
+   "pushed": "2023-12-28",
+   "description": "Python script to set contents of Bluetooth low energy enabled LED name badges.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Doridian/ledbadge": {
+   "stars": 2,
+   "pushed": "2022-09-06",
+   "description": "Programmer for cheap Aliexpress Bluetooth LED Badges. Huge thanks to https://github.com/Nilhcem/ble-led-name-badge-android",
+   "language": "Python",
+   "homepage": "",
+   "archived": true
+  },
+  "orangecms/fossasia-badge": {
+   "stars": 3,
+   "pushed": "2024-05-31",
+   "description": "simple tool to put custom text and animations on the badge, written in Go",
+   "language": "Go",
+   "homepage": "",
+   "archived": false
+  },
+  "paulkoehlerdev/go-namebadge": {
+   "stars": 1,
+   "pushed": "2026-12-28",
+   "description": "A crude golang application for talking to a s1144 name badge",
+   "language": "Go",
+   "homepage": "",
+   "archived": false
+  },
+  "vchaindz/led-name-badge": {
+   "stars": 1,
+   "pushed": "2026-03-25",
+   "description": "Program LED name badges (VID 0x0416 / PID 0x5020) from the command line",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "KMnO4-zx/led-badge-py": {
+   "stars": 1,
+   "pushed": "2026-03-06",
+   "description": "led-badge-py 通过Python代码直接控制LSLED蓝牙LED胸牌",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "perillamint/lsled-rs": {
+   "stars": 0,
+   "pushed": "2023-12-29",
+   "description": "LSLED driver written in Rust",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "ddland/LED-digital-namebadge": {
+   "stars": 0,
+   "pushed": "2026-11-30",
+   "description": "Python library for a LED digital namebadge (LS32)",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "manolab/scroller": {
+   "stars": 0,
+   "pushed": "2026-11-21",
+   "description": "Gestisci da terminale i display LED a scorrimento CH583 (USB 0416:5020): 8 messaggi, font per messaggio, anteprima LED. macOS, Linux, Windows.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ianaya89/badge-cli": {
+   "stars": 0,
+   "pushed": "2026-05-27",
+   "description": "Bash wrapper around led-name-badge-ls32 for controlling USB LED name badges",
+   "language": "Shell",
+   "homepage": "",
+   "archived": false
+  },
+  "rdubar/led-name-badge-mac": {
+   "stars": 2,
+   "pushed": "2026-09-15",
+   "description": "macOS wrapper and setup for a USB HID LED name badge",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "oxocero/zigled": {
+   "stars": 0,
+   "pushed": "2025-10-20",
+   "description": "Programmer for an old LED name tag written using Zig.",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "MHohenberg/led-badge-44x11": {
+   "stars": 7,
+   "pushed": "2019-05-25",
+   "description": "Upload tool for an led name tag with USB-HID interface",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "monoflop/USBNameTagLEDTool": {
+   "stars": 1,
+   "pushed": "2019-12-27",
+   "description": "A tool to communicate with the 'VADIV LED-NAMETAG' through USB-HID interface.",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "KleinerKobold/led-name-badge-11x44-docker": {
+   "stars": 0,
+   "pushed": "2025-08-25",
+   "description": "A container for the led badge from berrybase",
+   "language": "Makefile",
+   "homepage": "",
+   "archived": false
+  },
+  "romkey/hass-badgemagic": {
+   "stars": 0,
+   "pushed": "2026-10-19",
+   "description": "Home Assistant integration and Python library for FOSSASIA Badge Magic Bluetooth LED name badges",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "rony-x2/Led-Badge-44x11---Home-Assistant": {
+   "stars": 1,
+   "pushed": "2026-10-09",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ProtoSparky/badgemagic_streamer": {
+   "stars": 0,
+   "pushed": "2026-04-09",
+   "description": "simple python app for streaming bitmaps to badgemagic badges",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "romkey/hub75-badge-magic": {
+   "stars": 0,
+   "pushed": "2026-10-20",
+   "description": "Make a HUB75 LED matrix on an Adafruit Matrix Portal S3 act like a Bluetooth Badge Magic LED badge (CircuitPython)",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "szczys/ls-led-proxy": {
+   "stars": 0,
+   "pushed": "2026-05-04",
+   "description": "Proxy from Golioth IoT cloud to BLE LED nametag",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "szczys/lsled_ble_standin": {
+   "stars": 0,
+   "pushed": "2026-04-26",
+   "description": "Dev hack that appears to be a BLE LED nametag",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "shmlkv/pomo": {
+   "stars": 0,
+   "pushed": "2026-01-04",
+   "description": "Pomodoro timer for LED Name Badge (LS32).",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Legion2/badge-dashboard": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "Show stats from different source on badge",
+   "language": "Kotlin",
+   "homepage": "",
+   "archived": false
+  },
+  "rngtng/badgemagic-animations": {
+   "stars": 2,
+   "pushed": "2027-01-01",
+   "description": "Animations for the 44x11 LED name badge, with a web app that sends them over Bluetooth",
+   "language": "Python",
+   "homepage": "http://www.rngtng.com/badgemagic-animations/",
+   "archived": false
+  },
+  "Lartsch/badgemagic-animations": {
+   "stars": 2,
+   "pushed": "2026-12-28",
+   "description": "A tool that programmatically creates animations for 44x11 LED badges, including custom text animations, direct flashing and a preview feature.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "soupglasses/ledbadge": {
+   "stars": 0,
+   "pushed": "2026-12-27",
+   "description": "Custom animations for the FOSSASIA Badge Magic LED name badge",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "woditschka/led-badge": {
+   "stars": 0,
+   "pushed": "2026-12-27",
+   "description": "AI-assisted pixel art and animation tools for programmable LED badges, compatible with Badge Wizard.",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "MrKernelPanic-dev/led-badge": {
+   "stars": 0,
+   "pushed": "2026-12-03",
+   "description": "Tiny pixel-art scenes and animations for 11×44 USB LED name badges on Linux",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "HRDHRD5/led-nametag-animations": {
+   "stars": 0,
+   "pushed": "2026-03-14",
+   "description": "A collection of different nametag animations",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "BergByte/LED-Badge-Designer": {
+   "stars": 1,
+   "pushed": "2025-12-30",
+   "description": "Design custom pixel animations or parse videos for your LED name badge (48x11 pixels)",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  },
+  "Sanduuz/GIF2LEDBadge": {
+   "stars": 0,
+   "pushed": "2024-01-03",
+   "description": "This project tries to automate the process of writing custom 'animations' from GIFs to a 11x44 LED matrix badge.",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "mexomagno/gif2sprites": {
+   "stars": 6,
+   "pushed": "2023-10-03",
+   "description": "Converts animated gif to a single image with it's sprites. Designed to work with the 33x11 led name badge ls32",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "fraggerfox/img2badge": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "Convert images or parts of it to a 1-bit png for display in a led badge.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "fraggerfox/font2badge": {
+   "stars": 0,
+   "pushed": "2026-12-18",
+   "description": "A small utility to convert a given font and corpus to a 1-bit png for display in a led badge.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "syspart/blinkenlights-badge": {
+   "stars": 0,
+   "pushed": "2019-08-11",
+   "description": "Show blinkenlights movies on a \"LED name badge\"",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Meerbaer/led-badge-german": {
+   "stars": 0,
+   "pushed": "2026-12-28",
+   "description": "German alphabet support for the LED badge",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "NickoScope/LED-Badge-CH582M": {
+   "stars": 1,
+   "pushed": "2026-09-11",
+   "description": "Tools and reverse-engineering notes for the 11x44 WCH CH582M LED name badge (USB 0416:5020 / BLE LSLED) on macOS: USB HID and BLE control on stock firmware, flashing badgemagic, working RTC clock",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "Lars-Thestorf/LED-Nametag-reverse-engeneering": {
+   "stars": 0,
+   "pushed": "2021-12-07",
+   "description": "Reverse Engeneering a sertronics led-nametag",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "SubodhDahal/led-nametag-reverse-engineering": {
+   "stars": 0,
+   "pushed": "2018-12-01",
+   "description": "Reverse-engineering a LED nametag display to be programmed using a Linux system",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "weberval/40c3-badgemagic-rs-workshop": {
+   "stars": 0,
+   "pushed": "2026-12-29",
+   "description": "",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "openwch/ch583": {
+   "stars": 194,
+   "pushed": "2025-08-14",
+   "description": "The datasheet/SDK/HDK docmentation of Bluetooth LE RISC-V MCU CH582M/CH583M",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "ch32-rs/wchisp": {
+   "stars": 354,
+   "pushed": "2026-11-15",
+   "description": "Rust-based Command Line Tool for WCH MCU USB-ISP Programming",
+   "language": "Rust",
+   "homepage": "https://ch32-rs.github.io/wchisp/",
+   "archived": false
+  },
+  "ch32-rs/ch58x-hal": {
+   "stars": 53,
+   "pushed": "2026-05-11",
+   "description": "HAL for the CH583/CH582/CH581 family of microcontrollers. BLE 5.3, RISC-V Qingke V4.",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "ElectronicCats/arduino-wch58x": {
+   "stars": 65,
+   "pushed": "2025-10-30",
+   "description": "Arduino core for the WCH58x",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "WeActStudio/WeActStudio.WCH-BLE-Core": {
+   "stars": 137,
+   "pushed": "2026-11-03",
+   "description": "CH573F/CH582F/CH592F/CH584F Core Board with BLE 4.2&BLE 5.3",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "IOsetting/ch583-template": {
+   "stars": 5,
+   "pushed": "2024-06-27",
+   "description": "WCH CH582/CH583 GNU GCC project template and examples",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "mo10/ch58x-cmake-template": {
+   "stars": 8,
+   "pushed": "2023-09-09",
+   "description": "A simple ch58x cmake project template.",
+   "language": "CMake",
+   "homepage": "",
+   "archived": false
+  },
+  "SoCXin/CH583": {
+   "stars": 21,
+   "pushed": "2024-02-25",
+   "description": "L1 R1：WCH RISC-V4A BLE SoC (CH583/CH582/CH581)",
+   "language": "C",
+   "homepage": "https://doc.soc.xin/CH583",
+   "archived": false
+  },
+  "amane-katagiri/m1-8-writer": {
+   "stars": 6,
+   "pushed": "2024-04-03",
+   "description": "USB writer for M1-8 12x48 matrix LED name badge.",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "drossberg/LedBadge": {
+   "stars": 0,
+   "pushed": "2025-12-29",
+   "description": "M1-8 LED badge data generation and upload",
+   "language": "C++",
+   "homepage": "",
+   "archived": false
+  },
+  "larsmm/ble-led-badge-pwa": {
+   "stars": 1,
+   "pushed": "2026-04-27",
+   "description": "Progressive Web App for sending text and pixel images to compatible 12x48 BLE LED badges over Web Bluetooth.",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  },
+  "DirkReiners/LEDBadgeProgrammer": {
+   "stars": 72,
+   "pushed": "2018-11-21",
+   "description": "Little tool to program LED name badges",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "stoggi/ledbadge": {
+   "stars": 16,
+   "pushed": "2015-03-29",
+   "description": "Python script to control a B1248 LED badge",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ghewgill/ledbadge": {
+   "stars": 16,
+   "pushed": "2012-03-31",
+   "description": "Python utilities for LED name badge",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ajesler/ledbadge-rb": {
+   "stars": 7,
+   "pushed": "2014-01-09",
+   "description": "A library for writing to a B1236 LED badge via a serial connection",
+   "language": "Ruby",
+   "homepage": "",
+   "archived": false
+  },
+  "nzbart/led": {
+   "stars": 1,
+   "pushed": "2025-09-14",
+   "description": "A programming API in C# / .NET for the B1248 LED name badge that I got from CodeMania in Auckland, New Zealand.   Currently you can send messages into the first slot, so it works well as when attached to a PC, for example as a build status monitor.  Contributions are welcome!",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "FrankLouw/b1248-name-badge-programmer": {
+   "stars": 0,
+   "pushed": "2026-10-17",
+   "description": "Cross-platform GUI for programming the B1248 (0483:5750) USB-HID LED name badge",
+   "language": "Java",
+   "homepage": "",
+   "archived": false
+  },
+  "k-natori/LEDBadgeWriter": {
+   "stars": 0,
+   "pushed": "2014-12-20",
+   "description": "Unofficial writer software of LED name badge, which called N1248R/G/B or NET-PL2303, for Mac OS X.",
+   "language": "Objective-C",
+   "homepage": "",
+   "archived": false
+  },
+  "Effix/LedBadge": {
+   "stars": 31,
+   "pushed": "2018-07-04",
+   "description": "Custom firmware and library for displaying imagery on a small led name badge",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "thentenaar/usb-badge": {
+   "stars": 25,
+   "pushed": "2016-03-19",
+   "description": "Control software for the Inland (FURI KEYSHINE) USB LED Badge.",
+   "language": "C",
+   "homepage": "",
+   "archived": true
+  },
+  "alexmg/led-badge-studio": {
+   "stars": 0,
+   "pushed": "2026-12-28",
+   "description": "Cross-platform AwAUI desktop utility for programming the 7×24 USB Rechargeable LED Scrolling Badge (Silicon Labs CP2102, VID_10C4&PID_EA60)",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "hybridherbst/web-bluetooth-e87": {
+   "stars": 27,
+   "pushed": "2026-03-01",
+   "description": "Web Bluetooth writer for E87 tags (384x384 pixels)",
+   "language": "Python",
+   "homepage": "https://hybridherbst.github.io/web-bluetooth-e87/",
+   "archived": false
+  },
+  "Manaiakalani/auracast": {
+   "stars": 21,
+   "pushed": "2026-12-28",
+   "description": "Open-source web app for E87 and L8 round LED badges, using Web Bluetooth.",
+   "language": "Python",
+   "homepage": "https://manaiakalani.github.io/auracast/",
+   "archived": false
+  },
+  "TobleMiner/RGB-led-nametag": {
+   "stars": 7,
+   "pushed": "2023-04-07",
+   "description": "A small 48x16 pixel wearable LED canvas",
+   "language": "OpenSCAD",
+   "homepage": "",
+   "archived": false
+  },
+  "mulbc/rgb-badge": {
+   "stars": 0,
+   "pushed": "2026-12-26",
+   "description": "Open-source 48x16 RGB LED badge with BLE and USB-C charging",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "hackwinkel/39C3LEDbadge": {
+   "stars": 3,
+   "pushed": "2026-01-05",
+   "description": "hardware design files and firmware for an electronic name tag created for  39C3 ",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "kanni/led-badge-lab": {
+   "stars": 1,
+   "pushed": "2026-12-30",
+   "description": "",
+   "language": "C",
+   "homepage": "",
+   "archived": false
+  },
+  "calnix-dev/led-animation-app": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "roobert/led-badge-toolbox": {
+   "stars": 0,
+   "pushed": "2027-01-01",
+   "description": "",
+   "language": "Objective-C",
+   "homepage": "",
+   "archived": false
+  },
+  "roobert/badge-lab": {
+   "stars": 0,
+   "pushed": "2026-12-29",
+   "description": "",
+   "language": "JavaScript",
+   "homepage": "",
+   "archived": false
+  },
+  "greygolus/greybadge": {
+   "stars": 0,
+   "pushed": "2026-07-13",
+   "description": "",
+   "language": "JavaScript",
+   "homepage": "https://greybadge.vercel.app",
+   "archived": false
+  },
+  "GhostHanger/LUMA": {
+   "stars": 2,
+   "pushed": "2026-12-29",
+   "description": "",
+   "language": "JavaScript",
+   "homepage": "",
+   "archived": false
+  },
+  "manzari/all-the-badges": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "",
+   "language": "C++",
+   "homepage": "",
+   "archived": false
+  },
+  "manzari/bruce-all-the-led-badges": {
+   "stars": 0,
+   "pushed": "2026-12-30",
+   "description": "",
+   "language": "JavaScript",
+   "homepage": "",
+   "archived": false
+  },
+  "bobbyrc/GDQBadgeEditor": {
+   "stars": 0,
+   "pushed": "2026-07-10",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "dianwu/led-badge-clock": {
+   "stars": 0,
+   "pushed": "2026-10-25",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "MnlPhlp/badge_designer": {
+   "stars": 1,
+   "pushed": "2026-03-24",
+   "description": "",
+   "language": "Rust",
+   "homepage": "",
+   "archived": false
+  },
+  "davidbullado/badge-en-direct": {
+   "stars": 0,
+   "pushed": "2026-12-23",
+   "description": "",
+   "language": "HTML",
+   "homepage": "",
+   "archived": false
+  },
+  "Gabrieli2806/GBadge-WinUI": {
+   "stars": 0,
+   "pushed": "2026-12-24",
+   "description": "",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "tobiweisss/40c3-magic-badge": {
+   "stars": 0,
+   "pushed": "2026-12-31",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "jacksalici/MagicBadgeCountdown": {
+   "stars": 0,
+   "pushed": "2026-09-25",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "DeinAlbtraumTV/NametagBitmapper": {
+   "stars": 1,
+   "pushed": "2025-05-06",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "weberval/badgemagic-rs-config-repository": {
+   "stars": 0,
+   "pushed": "2026-12-25",
+   "description": "",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "Leone25/ch32fun-badgemagic-editor": {
+   "stars": 0,
+   "pushed": "2026-01-06",
+   "description": "",
+   "language": "Vue",
+   "homepage": "",
+   "archived": false
+  },
+  "RedCommander735/badgemagic-ui": {
+   "stars": 0,
+   "pushed": "2026-06-12",
+   "description": "",
+   "language": "Vue",
+   "homepage": "",
+   "archived": false
+  },
+  "lepirlouit/led-name-badge-draw": {
+   "stars": 0,
+   "pushed": "2023-01-31",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "ZakLawrence/LED-Badge": {
+   "stars": 0,
+   "pushed": "2026-11-18",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "timhodson/ble-led-badge": {
+   "stars": 4,
+   "pushed": "2026-02-13",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "whitegiveplane/CH546-USB-HID-LED-Badge-Control": {
+   "stars": 0,
+   "pushed": "2025-12-10",
+   "description": "",
+   "language": "C#",
+   "homepage": "",
+   "archived": false
+  },
+  "wahackr/CH582M-LED-Badge-11-Editor": {
+   "stars": 0,
+   "pushed": "2026-08-22",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "wahackr/CH582M-LED-Badge-11-iPhone-Editor": {
+   "stars": 0,
+   "pushed": "2026-08-25",
+   "description": "",
+   "language": "Swift",
+   "homepage": "",
+   "archived": false
+  },
+  "wdog/SpaceBadge": {
+   "stars": 0,
+   "pushed": "2025-11-09",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "johsoderi/led-name-badge-ls32": {
+   "stars": 0,
+   "pushed": "2026-12-11",
+   "description": "",
+   "language": "Python",
+   "homepage": "",
+   "archived": false
+  },
+  "fashiontec/badgemagic-art": {
+   "stars": 2,
+   "pushed": "2025-12-29",
+   "description": "",
+   "language": "",
+   "homepage": "",
+   "archived": false
+  },
+  "deployed/badgemagic": {
+   "stars": 0,
+   "pushed": "2024-05-29",
+   "description": "",
+   "language": "TypeScript",
+   "homepage": "",
+   "archived": false
+  }
+ }
+}
