@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { age, filter, merge, sort } from "./list.js";
+import { age, filter, merge, pick, preview, sort } from "./list.js";
 
 const read = (name) => JSON.parse(readFileSync(new URL(name, import.meta.url)));
 const facts = { stars: 3, pushed: "2026-12-30", description: "Theirs", language: "Rust", homepage: "", archived: false };
@@ -49,6 +49,27 @@ test("age is told in days, months and years", () => {
   assert.deepEqual(age("2024-12-01", now), { text: "2 years ago", state: "dormant" });
   // A push after the page's clock, in another time zone
   assert.equal(age("2027-01-02", now).text, "today");
+});
+
+test("a pick brings its entry and the reason, and is left out if the entry is gone", () => {
+  const [group] = pick([{ title: "T", picks: [{ link: "a/b", why: "W" }, { link: "x/y", why: "W" }] }], [merged({ repo: "a/b" })]);
+  assert.deepEqual(group.picks.map(({ title, why, stars }) => [title, why, stars]), [["b", "W", 3]]);
+});
+
+test("a pick marked as app leads to its website, if it has one", () => {
+  const url = (entry) => pick([{ picks: [{ link: "a/b", why: "W", app: true }] }], [entry])[0].picks[0].url;
+  assert.equal(url(merged({ repo: "a/b" }, { homepage: "https://a.example" })), "https://a.example");
+  assert.equal(url(merged({ repo: "a/b" })), "https://github.com/a/b");
+});
+
+test("a long category starts short, but never hides just one entry", () => {
+  assert.deepEqual([3, 5, 6, 7, 23].map((count) => preview(count)), [3, 5, 6, 5, 5]);
+});
+
+test("every pick is in the list", () => {
+  const keys = read("links.json").flatMap((category) => category.entries).map((entry) => entry.repo ?? entry.url);
+  const links = read("picks.json").flatMap((group) => group.picks).map((entry) => entry.link);
+  assert.deepEqual(links.filter((link) => !keys.includes(link)), []);
 });
 
 test("every repository is listed once and has facts", () => {

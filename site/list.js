@@ -7,6 +7,7 @@ export function merge(categories, stats) {
   return categories.flatMap((category) => category.entries.map((entry) => {
     const facts = entry.repo ? stats[entry.repo] ?? {} : {};
     return {
+      key: entry.repo ?? entry.url,
       category: category.id,
       title: entry.title ?? entry.repo.split("/")[1],
       owner: entry.repo ? entry.repo.split("/")[0] : new URL(entry.url).hostname.replace(/^www\./, ""),
@@ -29,6 +30,24 @@ export function filter(entries, { search = "", category = "" }) {
     const text = [entry.title, entry.owner, entry.text, entry.language].join(" ").toLowerCase();
     return (!category || entry.category === category) && words.every((word) => text.includes(word));
   });
+}
+
+/** The groups of recommendations, each pick with its entry from the list. */
+export function pick(groups, entries) {
+  const byKey = new Map(entries.map((entry) => [entry.key, entry]));
+  return groups.map((group) => ({
+    ...group,
+    picks: group.picks.filter(({ link }) => byKey.has(link)).map(({ link, why, app }) => {
+      const entry = byKey.get(link);
+      // Who just wants to use an app should not land in its source code
+      return { ...entry, why, url: (app && entry.homepage) || entry.url };
+    }),
+  }));
+}
+
+/** How many entries of a category to show at first. Hiding a single one is not worth a button. */
+export function preview(count, limit = 5) {
+  return count <= limit + 1 ? count : limit;
 }
 
 /** Sorted by "stars", "pushed" or "title". Links without numbers come last. */

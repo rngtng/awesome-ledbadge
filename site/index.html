@@ -22,7 +22,7 @@
   header p { max-width: 65ch; margin: 0 0 8px; color: var(--dim); }
   .tools {
     position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 10px; padding: 12px 0;
-    margin-top: 16px; background: var(--ground);
+    margin-top: 4px; background: var(--ground);
   }
   input, select {
     font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
@@ -31,27 +31,41 @@
   #search { flex: 1 1 220px; }
   #category, #sort { flex: 0 1 auto; max-width: 100%; }
   #count { margin: 4px 0 0; color: var(--dim); font-size: .9rem; }
-  section { margin-top: 32px; }
+  section { margin-top: 36px; }
   h2 { font-size: 1.2rem; margin: 0; }
   h2 span { color: var(--dim); font-weight: 400; }
   section > p { margin: 2px 0 0; color: var(--dim); }
-  .grid { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
-  .card {
-    position: relative; display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 14px;
-    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
-  }
-  .card:hover { border-color: var(--dim); }
-  .card h3 { margin: 0; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
-  .card h3 a { text-decoration: none; }
-  /* The whole card is the link; the homepage link lies above it */
-  .card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+  ol, ul { list-style: none; margin: 0; padding: 0; }
   .owner { color: var(--dim); font-size: .85rem; overflow-wrap: anywhere; }
+  #tiles { display: grid; gap: 14px; margin-top: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+  .tile { padding: 18px; min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  .tile h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
+  .tile p { margin: 2px 0 0; font-size: .92rem; }
+  .tile .hint { color: var(--dim); }
+  .tile .warning { margin-top: 8px; color: #ff8f7a; }
+  .tile li { margin-top: 14px; overflow-wrap: anywhere; }
+  .rows { margin-top: 10px; border-top: 1px solid var(--line); }
+  .row {
+    position: relative; display: grid; gap: 4px 20px; align-items: baseline; padding: 11px 8px;
+    grid-template-columns: minmax(0, 17rem) minmax(0, 1fr) 19rem; border-bottom: 1px solid var(--line);
+  }
+  .row:hover { background: var(--panel); }
+  .row h3 { margin: 0; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; }
+  .row h3 a { text-decoration: none; }
+  /* The whole row is the link; the website link lies above it */
+  .row h3 a::after { content: ""; position: absolute; inset: 0; }
   .text {
     margin: 0; font-size: .92rem; overflow-wrap: anywhere;
-    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
   }
   .text.none { color: var(--dim); font-style: italic; }
-  .facts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: auto; padding-top: 6px; color: var(--dim); font-size: .85rem; }
+  .facts { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--dim); font-size: .85rem; }
+  .more {
+    font: inherit; color: inherit; cursor: pointer; margin-top: 12px; padding: 9px 16px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+  }
+  .more:hover { border-color: var(--dim); }
+  [hidden] { display: none !important; }
   .facts a { position: relative; color: var(--text); }
   .pushed::before {
     content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%;
@@ -63,8 +77,10 @@
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: .9rem; }
   footer p { max-width: 70ch; margin: 0 0 8px; }
   a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .card h3 a:focus-visible { outline: none; }
-  .card h3 a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .row h3 a:focus-visible { outline: none; }
+  .row h3 a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
+  @media (max-width: 860px) { .row { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 560px) { .tools { position: static; } #category, #sort { flex: 1 1 140px; } }
 </style>
 </head>
@@ -75,8 +91,18 @@
   <p>Firmware, apps, tools, pixel art and protocol notes for the 44x11 LED name badge, known as Badge Magic,
     LSLED, LS32, S1144 or B1144. Many have the CH582M chip, but not all: the same name or USB ID 0416:5020 can hide
     another one.</p>
-  <p>Collected by search, not tested. Descriptions are mostly the authors' own.</p>
 </header>
+
+<section id="start">
+  <h2>What do you want to do?</h2>
+  <p>A few places to start, chosen from the descriptions. Not tested yet.</p>
+  <div id="tiles"></div>
+</section>
+
+<section>
+  <h2>All projects</h2>
+  <p>Collected by search, not tested. Descriptions are mostly the authors' own.</p>
+</section>
 
 <div class="tools">
   <input id="search" type="search" placeholder="Search, for example rust bluetooth" aria-label="Search">
