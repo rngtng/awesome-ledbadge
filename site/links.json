@@ -12,9 +12,10 @@
     {"repo": "flathub/org.fossasia.BadgeMagic", "note": "Flathub package of the app"},
     {"title": "Badge Magic website", "url": "https://badgemagic.fossasia.org/", "note": "Start page with apps, guides and the art collection"},
     {"title": "Badge Magic on F-Droid", "url": "https://f-droid.org/packages/org.fossasia.badgemagic/", "note": "Android app"},
-    {"title": "Badge Magic in the App Store", "url": "https://apps.apple.com/us/app/id6740176888", "note": "iPhone and iPad app"}
+    {"title": "Badge Magic in the App Store", "url": "https://apps.apple.com/us/app/id6740176888", "note": "iPhone and iPad app"},
+    {"title": "Badge Magic on Google Play", "url": "https://play.google.com/store/apps/details?id=org.fossasia.badgemagic", "note": "Android app"}
   ]},
-  {"id": "firmware", "title": "Firmware", "hint": "Replaces the software on the badge. Check your board first: flashing cannot be undone", "entries": [
+  {"id": "firmware", "title": "Firmware", "hint": "Only for the chip and board a project names. The original firmware cannot be read out, so it is lost after flashing", "entries": [
     {"repo": "LeonKohli/ledbadge"},
     {"repo": "unk1nd/badgemagic"},
     {"repo": "xecaz/badge.magic.xecaz", "note": "Demo-scene firmware with 16 brightness levels: plasma, moiré, wire cubes"},
@@ -39,7 +40,8 @@
     {"repo": "hibbes/led-badge"},
     {"repo": "Timon-sys/badgemagic-toolkit"},
     {"title": "hueso/badgemagic-firmware", "url": "https://gitea.kosmos.org/hueso/badgemagic-firmware", "note": "FOSSASIA firmware fork on Gitea, with notes on the CH582"},
-    {"title": "hueso/bagdewitch", "url": "https://gitea.kosmos.org/hueso/bagdewitch", "note": "Firmware with an enhanced menu"}
+    {"title": "hueso/bagdewitch", "url": "https://gitea.kosmos.org/hueso/bagdewitch", "note": "Firmware with an enhanced menu"},
+    {"title": "ceemos/rustbadge", "url": "https://git.chaostreffbern.ch/ceemos/rustbadge", "note": "Early demo firmware in Rust with two-level shading, on the GitLab of Chaostreff Bern"}
   ]},
   {"id": "web", "title": "Web apps", "hint": "Run in the browser, over WebHID or Web Bluetooth", "entries": [
     {"repo": "thangman22/badge-magic-web"},
@@ -141,7 +143,10 @@
     {"title": "39C3: LED hacking with Go", "url": "https://events.ccc.de/congress/2025/hub/event/detail/led-hacking-with-go", "note": "Workshop"},
     {"title": "39C3: LED Badge Magic Design Jam", "url": "https://events.ccc.de/congress/2025/hub/en/event/detail/led-badge-magic-design-jam", "note": "Workshop"},
     {"title": "40C3 BadgeMagic LED Workshop Badge", "url": "https://badge.gallery/badges/40c3-badgemagic-led-workshop-badge", "note": "Entry in the catalogue Hacker Con Badges"},
-    {"title": "element14 forum: LED badge", "url": "https://community.element14.com/members-area/f/forum/52624/led-badge", "note": "Thread about the USB badge on Linux"}
+    {"title": "element14 forum: LED badge", "url": "https://community.element14.com/members-area/f/forum/52624/led-badge", "note": "Thread about the USB badge on Linux"},
+    {"title": "36C3: Lightning Talks Day 2", "url": "https://media.ccc.de/v/36c3-10524-lightning_talks_day_2", "note": "Recording with a short talk on Badge Magic by Mario Behling"},
+    {"title": "Mikrocontroller.net: STM32 clone in an LED name badge?", "url": "https://www.mikrocontroller.net/topic/543431", "note": "German thread: a badge with USB 0416:5020 that probably has a MindMotion MM32 chip, not a CH582M"},
+    {"title": "FCC filing of the NB1144", "url": "https://fccid.io/2A8UNLEDBADGENB1144/User-Manual/user-manual-6236121", "note": "User manual and radio data of a 44x11 Bluetooth badge, probably made by LeSun"}
   ]},
   {"id": "chip", "title": "CH582/CH583 tools", "hint": "SDKs, hardware libraries and flashers for the chip", "entries": [
     {"repo": "openwch/ch583"},
@@ -152,6 +157,9 @@
     {"repo": "IOsetting/ch583-template"},
     {"repo": "mo10/ch58x-cmake-template"},
     {"repo": "SoCXin/CH583"}
+  ]},
+  {"id": "shops", "title": "Where to buy", "hint": "Shops rarely name the chip. Look at the board before you flash anything", "entries": [
+    {"title": "PCBoard.ca: LED name tag badge", "url": "https://www.pcboard.ca/programmable-led-name-tag-badge", "note": "44x11 with USB-C, in a Bluetooth and a USB version; chip not stated"}
   ]},
   {"id": "related", "title": "Other LED badges", "hint": "Different size, chip or protocol, such as M1-8 (12x48) and B1248", "entries": [
     {"repo": "amane-katagiri/m1-8-writer"},
