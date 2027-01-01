@@ -39,8 +39,10 @@ export function pick(groups, entries) {
     ...group,
     picks: group.picks.filter(({ link }) => byKey.has(link)).map(({ link, why, app }) => {
       const entry = byKey.get(link);
-      // Who just wants to use an app should not land in its source code
-      return { ...entry, why, url: (app && entry.homepage) || entry.url };
+      // Who just wants to use an app should not land in its source code. Browsers allow Bluetooth and USB only
+      // over https, but some projects give their address with http.
+      const website = app && entry.homepage.replace(/^http:/i, "https:");
+      return { ...entry, why, url: website || entry.url };
     }),
   }));
 }

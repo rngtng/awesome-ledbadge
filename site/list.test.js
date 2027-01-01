@@ -59,6 +59,7 @@ test("a pick brings its entry and the reason, and is left out if the entry is go
 test("a pick marked as app leads to its website, if it has one", () => {
   const url = (entry) => pick([{ picks: [{ link: "a/b", why: "W", app: true }] }], [entry])[0].picks[0].url;
   assert.equal(url(merged({ repo: "a/b" }, { homepage: "https://a.example" })), "https://a.example");
+  assert.equal(url(merged({ repo: "a/b" }, { homepage: "http://a.example" })), "https://a.example");
   assert.equal(url(merged({ repo: "a/b" })), "https://github.com/a/b");
 });
 
