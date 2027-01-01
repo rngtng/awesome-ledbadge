@@ -14,6 +14,10 @@ Add it to [`site/links.json`](site/links.json) and open a pull request:
 - a GitHub repository as `repo`, with a `note` if its own description says too little
 - anything else as `title`, `url` and `note`
 
+The recommendations at the top of the page are in [`site/picks.json`](site/picks.json). `link` is the `repo` or `url`
+of an entry in the list, `why` says in a few words why to start there, and
+`"app": true` links to the website of the project instead of its source.
+
 ## Develop
 
 | Command | |

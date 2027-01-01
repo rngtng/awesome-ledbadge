@@ -1,0 +1,22 @@
+[
+  {"title": "Show my name or a text", "hint": "No flashing, works with the original firmware", "picks": [
+    {"link": "https://badgemagic.fossasia.org/", "why": "The app by FOSSASIA for phone and computer, with guides"},
+    {"link": "thangman22/badge-magic-web", "app": true, "why": "In the browser over Bluetooth, nothing to install"},
+    {"link": "FearTheDude/led-badge-web", "app": true, "why": "In the browser, over Bluetooth or USB"}
+  ]},
+  {"title": "Play animations and pixel art", "hint": "Ready-made pictures, and tools for your own", "picks": [
+    {"link": "fossasia/badgemagic-art", "why": "The shared collection of pixel art"},
+    {"link": "rngtng/badgemagic-animations", "app": true, "why": "Pick an animation and send it from the browser"},
+    {"link": "Lartsch/badgemagic-animations", "why": "Makes animations by program, with a preview"}
+  ]},
+  {"title": "Install new firmware", "hint": "For tinkerers", "warning": "Check chip and board first. The original firmware is lost for good.", "picks": [
+    {"link": "fossasia/badgemagic-firmware", "why": "Start here: how to tell the boards apart and how to flash"},
+    {"link": "LeonKohli/ledbadge", "why": "Comes with its own browser app"},
+    {"link": "unk1nd/badgemagic", "why": "A demo that shows what the hardware can do"}
+  ]},
+  {"title": "Write my own software", "hint": "Talk to the badge from a program", "picks": [
+    {"link": "fossasia/led-name-badge-ls32", "why": "Python over USB, the tool many others build on"},
+    {"link": "fossasia/badgemagic-rs", "why": "The same in Rust"},
+    {"link": "https://nilhcem.com/iot/reverse-engineering-bluetooth-led-name-badge", "why": "Explains the Bluetooth protocol step by step"}
+  ]}
+]
