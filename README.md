@@ -2,8 +2,8 @@
 
 **[Open the list](https://www.rngtng.com/awesome-ledbadge/)**
 
-Firmware, apps, tools, pixel art and protocol notes for the 44x11 LED name badge with the CH582M chip, sold as
-Badge Magic, LSLED, LS32, S1144 or B1144. A section of its own covers similar badges, such as the M1-8.
+Firmware, apps, tools, pixel art and protocol notes for the 44x11 LED name badge, known as Badge Magic, LSLED,
+LS32, S1144 or B1144. Many have the CH582M chip, but not all. A section of its own covers similar badges, such as the M1-8.
 
 The links were collected by search and are not tested yet.
 
